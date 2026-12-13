@@ -13,6 +13,36 @@
 	<link rel="stylesheet" href="css/style.css">
 	<link rel="stylesheet" type="text/css" href="icons/flaticon.css">
   <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+	<style>
+	/* Placeholder for project cards whose image hasn't been added yet */
+	.card-ph {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		justify-content: center;
+		width: 100%;
+		aspect-ratio: 16 / 10;
+		border: 2px dashed #9676df;
+		border-radius: 8px;
+		background: #f5f1fd;
+		color: #704CC2;
+		font-family: 'Montserrat', sans-serif;
+		font-size: 18px;
+		font-weight: 600;
+		text-align: center;
+	}
+	.card-ph small { font-size: 13px; font-weight: 400; color: #565162; margin-top: 6px; }
+	.card-brand {
+		display: inline-block;
+		font-family: 'Montserrat', sans-serif;
+		font-size: 14px;
+		font-weight: 700;
+		letter-spacing: 2px;
+		text-transform: uppercase;
+		color: #9676df;
+		white-space: nowrap;
+	}
+	</style>
 
 </head>
 
@@ -54,6 +84,20 @@
 		 </div>
  </div>
 		<main id="section-projects" class="projects">
+			<!-- Cardinal Health: Biopharma Insights -->
+			<section class="project row-index">
+				<div class="col-md-45  project-description-oceanleaf">
+					<div class="logo-ucconect" style="width: 200px;">
+						<img src="CAHimg/cardinal-logo.png" alt="Cardinal Health logo" onerror="this.outerHTML='<span class=&quot;card-brand&quot;>Cardinal Health</span>'">
+					</div>
+					<h2>Biopharma Insights: AI-Assisted Oncology Cohort Builder</h2>
+					<p>As UX Lead, I designed an AI-assisted cohort builder for Cardinal Health's Navista platform. Natural language drives the filters, 60K raw biomarker values are organized into NCCN-guided concepts, and a trust layer lets biopharma teams check a cohort before they analyze it. MVP shipped.</p>
+					<a href="biopharma-project.html">Learn more</a>
+				</div>
+				<div class="col-md-55  image-oceanleaf">
+					<img src="CAHimg/hero.png" alt="Biopharma Insights cohort builder" onerror="this.outerHTML='<div class=&quot;card-ph&quot;>Image coming soon<br><small>CAHimg/hero.png</small></div>'">
+				</div>
+			</section>
 			<section class="project row-index">
 				<div class="col-md-55  image-uconnect">
 					<img src="images2/DeployableArch.png" alt="uconnect project">

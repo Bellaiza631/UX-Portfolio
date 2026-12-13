@@ -1,140 +1,167 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
-
+<html lang="en">
 <head>
 	<meta charset="utf-8">
 	<title>Deployable Architecture Experience | Izabella Timmons</title>
-	<link rel="shortcut icon" type="image/png" href="images/logo.png">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<link href="https://fonts.googleapis.com/css?family=Montserrat:100,100i,200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900" rel="stylesheet">
-	<link href="https://fonts.googleapis.com/css?family=Cardo:400,400i,700" rel="stylesheet">
-	<link rel="stylesheet" href="css/reset.css">
-	<link rel="stylesheet" href="css/style.css">
-	<link rel="stylesheet" type="text/css" href="icons/flaticon.css">
-	<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
-</head>
-
-<body>
-	<!-- Password Protection Overlay -->
-	<div id="password-gate" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: #b7a0eb; z-index: 10000; display: flex; align-items: center; justify-content: center;">
-		<div style="background: white; padding: 40px 50px; border-radius: 12px; max-width: 400px; width: 90%; box-shadow: 0 10px 40px rgba(0,0,0,0.3);">
-			<h2 style="font-family: 'Montserrat', sans-serif; font-size: 24px; font-weight: 600; color: #333; margin-bottom: 5px; text-align: center;">🔒 Protected Work</h2>
-			<p style="font-family: 'Montserrat', sans-serif; font-size: 13px; color: #999; margin-bottom: 20px; text-align: center; font-weight: 500;">IBM NDA Required</p>
-			<p style="font-family: 'Montserrat', sans-serif; font-size: 14px; color: #666; margin-bottom: 25px; text-align: center; line-height: 1.5;">This case study contains confidential work. Password provided to hiring managers in application materials.</p>
-			<input type="password" id="password-input" placeholder="Enter password" style="width: 100%; padding: 12px 15px; font-family: 'Montserrat', sans-serif; font-size: 16px; border: 2px solid #ddd; border-radius: 6px; margin-bottom: 15px; box-sizing: border-box;" />
-			<button onclick="checkPassword()" style="width: 100%; padding: 12px; background: #3638DE; color: white; border: none; border-radius: 6px; font-family: 'Montserrat', sans-serif; font-size: 16px; font-weight: 600; cursor: pointer; transition: background 0.3s;">Submit</button>
-			<p id="error-message" style="font-family: 'Montserrat', sans-serif; font-size: 14px; color: #dc3545; margin-top: 15px; text-align: center; display: none;">Incorrect password. Please try again.</p>
-			<a href="index.html" style="display: block; text-align: center; margin-top: 20px; font-family: 'Montserrat', sans-serif; font-size: 14px; color: #3638DE; text-decoration: none;">← Back to Portfolio</a>
-		</div>
-	</div>
-
-	<div class="container" id="main-content" style="display: none;">
-		<header id="hero" class="header-cs">
-			<div class="top-menu">
-				<a href="index.html">
-					<img src="images/logo.svg" alt="logo" class="logo">
-				</a>
-				<nav class="site-nav site-nav-cs">
-					<ul>
-						<li><a href="index.html">Home</a></li>
-						<li><a href="about.html">About</a></li>
-						<li><a href="index.html#section-projects">Work</a></li>
-						<li><a href="https://izabellatimmons.com/IzabellaTimmonsResume-port.pdf" target="_blank">Resume</a></li>
-						<li><a href="contact.html">Contact me</a></li>
-					</ul>
-				</nav>
-				<div class="menu-toggle">
-					<div class="hamburger-cs"></div>
-				</div>
-			</div>
-			<div class="intro-project">
-				<div class="imageoceanleaf">
-					<img src="images2/DeployableArch.png" alt="Deployable Architecture">
-				</div>
-				<div class="intro-cs">
-					<div class="logo-oceanleaf">
-						<img src="images2/IBM_Logo1.png" alt="IBM Logo">
-					</div>
-					<p>As design lead, I optimized IBM's Deployable Architecture experience to accelerate adoption, driving 63% deployment growth. Achieved 81.25/100 satisfaction score, 91.25% usability rating, and 6.25/7 confidence score, validating the redesign's effectiveness.</p>
-				</div>
-			</div>
-		</header>
-
-		<main>
-			<section class="row">
-				<div class="wrap" style="text-align: center; padding: 100px 20px;">
-					<h2 style="font-family: 'Montserrat', sans-serif; font-size: 32px; font-weight: 600; color: #333; margin-bottom: 20px;">Case Study Coming Soon</h2>
-					<p style="font-family: 'Montserrat', sans-serif; font-size: 18px; color: #666; line-height: 1.6; max-width: 600px; margin: 0 auto 40px;">This project case study is currently under development. Please check back soon or contact me for more details about this work.</p>
-					<a href="index.html" style="display: inline-block; padding: 12px 30px; background: #3638DE; color: white; text-decoration: none; border-radius: 6px; font-family: 'Montserrat', sans-serif; font-size: 16px; font-weight: 600;">Back to Portfolio</a>
-				</div>
-			</section>
-		</main>
-
-		<footer>
-			<h4>Get in touch</h4>
-			<div class="social">
-				<ul class="icons-social">
-					<li><a href="https://www.linkedin.com/in/izabella-timmons-b2116453/"><i class="flaticon-linkedin"></i></a></li>
-					<li><a href="https://www.behance.net/bellaiza63c4d4"><i class="flaticon-behance"></i></a></li>
-					<li><a href="https://github.com/Bellaiza631"><i class="flaticon-github"></i></a></li>
-					<li><a href="https://twitter.com/Izabell23351266"><i class="flaticon-twitter"></i></a></li>
-					<li><a href="contact.html"><i class="flaticon-mail"></i></a></li>
-				</ul>
-			</div>
-			<p>Designed and developed by Izabella Timmons | © Copyright 2019</p>
-		</footer>
-	</div> <!-- Close main-content -->
-
-<script>
-// Password protection
-// Password protection with Base64 encoding (for portfolio protection only)
-// Note: Client-side protection is not cryptographically secure
-const correctPassword = atob("TXlwcm9qZWN0czIwMjZJVCE=");
-
-function checkPassword() {
-	const input = document.getElementById('password-input').value;
-	const errorMsg = document.getElementById('error-message');
-	
-	if (input === correctPassword) {
-		// Store in sessionStorage so it persists during the session
-		sessionStorage.setItem('projectAccess', 'granted');
-		showContent();
-	} else {
-		errorMsg.style.display = 'block';
-		document.getElementById('password-input').value = '';
-		document.getElementById('password-input').focus();
-	}
-}
-
-function showContent() {
-	document.getElementById('password-gate').style.display = 'none';
-	document.getElementById('main-content').style.display = 'block';
-}
-
-// Check if already authenticated in this session
-window.onload = function() {
-	if (sessionStorage.getItem('projectAccess') === 'granted') {
-		showContent();
-	}
-	
-	// Allow Enter key to submit
-	document.getElementById('password-input').addEventListener('keypress', function(e) {
-		if (e.key === 'Enter') {
-			checkPassword();
+	<meta name="robots" content="noindex">
+	<link rel="shortcut icon" type="image/png" href="images/logo.png">
+	<link href="https://fonts.googleapis.com/css?family=Montserrat:400,500,600&display=swap" rel="stylesheet">
+	<style>
+		html, body { margin: 0; height: 100%; }
+		body {
+			background: #b7a0eb;
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			font-family: 'Montserrat', sans-serif;
 		}
-	});
-};
-</script>
+		.lock {
+			background: #ffffff;
+			padding: 40px 50px;
+			border-radius: 12px;
+			max-width: 400px;
+			width: 90%;
+			box-sizing: border-box;
+			box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+			text-align: center;
+		}
+		.lock h1 { font-size: 24px; font-weight: 600; color: #333; margin: 0 0 5px; }
+		.lock .sub { font-size: 13px; color: #999; font-weight: 500; margin: 0 0 20px; }
+		.lock .note { font-size: 14px; color: #666; line-height: 1.5; margin: 0 0 25px; }
+		.lock input {
+			width: 100%;
+			padding: 12px 15px;
+			font: inherit;
+			font-size: 16px;
+			border: 2px solid #ddd;
+			border-radius: 6px;
+			margin-bottom: 15px;
+			box-sizing: border-box;
+		}
+		.lock input:focus { outline: none; border-color: #9676df; }
+		.lock button {
+			width: 100%;
+			padding: 12px;
+			background: #3638DE;
+			color: #ffffff;
+			border: none;
+			border-radius: 6px;
+			font: inherit;
+			font-size: 16px;
+			font-weight: 600;
+			cursor: pointer;
+		}
+		.lock button:disabled { opacity: 0.7; cursor: wait; }
+		.lock .error { font-size: 14px; color: #dc3545; margin: 15px 0 0; min-height: 1em; }
+		.lock a { display: block; margin-top: 20px; font-size: 14px; color: #3638DE; text-decoration: none; }
+		.sr-only { position: absolute; left: -9999px; }
+	</style>
+</head>
+<body>
+	<form class="lock" id="lock" autocomplete="off">
+		<h1>🔒 Protected Work</h1>
+		<p class="sub">NDA Required</p>
+		<p class="note">This case study contains confidential work. Password provided to hiring managers in application materials.</p>
+		<label for="pw" class="sr-only">Password</label>
+		<input type="password" id="pw" placeholder="Enter password" autofocus>
+		<button type="submit" id="go">Submit</button>
+		<p class="error" id="err" role="alert"></p>
+		<a href="index.html">← Back to Portfolio</a>
+		<noscript><p class="error">Please turn on JavaScript to view this case study.</p></noscript>
+	</form>
 
-<script async src="https://www.googletagmanager.com/gtag/js?id=UA-128981519-1"></script>
 <script>
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
-gtag('config', 'UA-128981519-1');
+// Encrypted page: AES-256-CBC + HMAC-SHA256, keys from PBKDF2-SHA256.
+// Generated by tools/lock-pages.rb; edit the source in _private/ instead.
+var LOCKED = {
+	salt: "CwH+fZEoce6cRmUFl7mqgQ==",
+	iterations: 600000,
+	iv: "PABh09+prSHDPCO9a+I9Jg==",
+	tag: "2bBRhVQ1X8ckhE6LfaS/AIPcFHt2+OwaNyI/VOoql9s=",
+	data: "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"
+};
+var KEY_NAME = "portfolioKey";
+
+function fromB64(s) {
+	var bin = atob(s), out = new Uint8Array(bin.length);
+	for (var i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i);
+	return out;
+}
+function toB64(bytes) {
+	var s = "";
+	for (var i = 0; i < bytes.length; i++) s += String.fromCharCode(bytes[i]);
+	return btoa(s);
+}
+async function deriveKey(password) {
+	var base = await crypto.subtle.importKey("raw", new TextEncoder().encode(password), "PBKDF2", false, ["deriveBits"]);
+	var bits = await crypto.subtle.deriveBits(
+		{ name: "PBKDF2", salt: fromB64(LOCKED.salt), iterations: LOCKED.iterations, hash: "SHA-256" },
+		base, 512);
+	return new Uint8Array(bits);
+}
+async function decrypt(rawKeys) {
+	var iv = fromB64(LOCKED.iv), data = fromB64(LOCKED.data);
+	var signed = new Uint8Array(iv.length + data.length);
+	signed.set(iv, 0);
+	signed.set(data, iv.length);
+	var macKey = await crypto.subtle.importKey("raw", rawKeys.slice(32, 64), { name: "HMAC", hash: "SHA-256" }, false, ["verify"]);
+	var ok = await crypto.subtle.verify("HMAC", macKey, fromB64(LOCKED.tag), signed);
+	if (!ok) throw new Error("wrong password");
+	var encKey = await crypto.subtle.importKey("raw", rawKeys.slice(0, 32), "AES-CBC", false, ["decrypt"]);
+	var plain = await crypto.subtle.decrypt({ name: "AES-CBC", iv: iv }, encKey, data);
+	return new TextDecoder().decode(plain);
+}
+function show(html) {
+	function swap() {
+		document.open();
+		document.write(html);
+		document.close();
+	}
+	// Replacing the page only works once the lock screen has finished loading.
+	if (document.readyState === "loading") {
+		document.addEventListener("DOMContentLoaded", swap, { once: true });
+	} else {
+		swap();
+	}
+}
+
+// Already unlocked in this browser session? Open straight away.
+(async function () {
+	var saved = sessionStorage.getItem(KEY_NAME);
+	if (!saved) return;
+	var form = document.getElementById("lock");
+	form.style.visibility = "hidden";
+	try { show(await decrypt(fromB64(saved))); }
+	catch (e) {
+		sessionStorage.removeItem(KEY_NAME);
+		form.style.visibility = "";
+	}
+})();
+
+document.getElementById("lock").addEventListener("submit", async function (e) {
+	e.preventDefault();
+	var input = document.getElementById("pw"), btn = document.getElementById("go"), err = document.getElementById("err");
+	err.textContent = "";
+	if (!window.crypto || !crypto.subtle) {
+		err.textContent = "This browser can't open protected pages. Please try a current version of Chrome, Safari, Firefox or Edge.";
+		return;
+	}
+	btn.disabled = true;
+	btn.textContent = "Unlocking…";
+	try {
+		var raw = await deriveKey(input.value);
+		var html = await decrypt(raw);
+		sessionStorage.setItem(KEY_NAME, toB64(raw));
+		show(html);
+	} catch (ex) {
+		err.textContent = "Incorrect password. Please try again.";
+		input.value = "";
+		input.focus();
+		btn.disabled = false;
+		btn.textContent = "Submit";
+	}
+});
 </script>
-
-<script src="js/design.js"></script>
 </body>
-
 </html>

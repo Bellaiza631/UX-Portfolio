@@ -1,0 +1,4 @@
+# Readable case-study sources and confidential images.
+# Never publish: tools/lock-pages.rb encrypts these into the public pages.
+_private/
+.DS_Store
