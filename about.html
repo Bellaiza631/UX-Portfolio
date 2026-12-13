@@ -3,7 +3,8 @@
 
 <head>
 	<meta charset="utf-8">
-	<title>Portfolio | Izabella Timmons</title>
+	<title>About | Izabella Timmons</title>
+	<meta name="description" content="About Izabella Timmons, Senior UX Designer in Columbus, Ohio: six years designing complex enterprise and AI-assisted products at IBM and Cardinal Health, IBM Trailblazer Design Award winner.">
 	<link rel="shortcut icon" type="image/png" href="images/logo.png">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<link href="https://fonts.googleapis.com/css?family=Montserrat:100,100i,200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900" rel="stylesheet">
@@ -12,83 +13,382 @@
 	<link rel="stylesheet" href="css/style.css">
 	<link rel="stylesheet" type="text/css" href="icons/flaticon.css">
 	<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+	<style>
+	/* ---------- About page ---------- */
+	.ab { font-family: 'Montserrat', sans-serif; color: #565162; }
+	.ab-section { padding: 70px 10%; }
+	.ab-section.tint { background: #f8f5fe; }
+	.ab h2 {
+		font-family: 'Cardo', serif;
+		font-size: 3.2rem;
+		font-weight: bold;
+		color: #565162;
+		margin-bottom: 30px;
+	}
+	.ab p { font-size: 17px; line-height: 1.7; margin-bottom: 18px; }
+	.ab strong { font-weight: 600; color: #333; }
+
+	/* Intro */
+	.ab-intro {
+		display: flex;
+		align-items: center;
+		gap: 60px;
+		padding-top: 160px;
+	}
+	.ab-photo { flex: 0 0 220px; }
+	.ab-photo img { width: 220px; height: auto; display: block; }
+	.ab-eyebrow {
+		font-size: 14px;
+		font-weight: 600;
+		letter-spacing: 2px;
+		text-transform: uppercase;
+		color: #9676df;
+		margin-bottom: 10px;
+	}
+	.ab-intro h1 {
+		font-family: 'Cardo', serif;
+		font-size: 4.8rem;
+		font-weight: bold;
+		line-height: 1.15;
+		color: #565162;
+		margin-bottom: 20px;
+	}
+	.ab-intro .lead { font-size: 19px; max-width: 760px; }
+	.ab-buttons { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 10px; }
+	.ab-btn {
+		display: inline-block;
+		border: 3px solid #9676df;
+		border-radius: 30px;
+		padding: 12px 28px;
+		font-size: 16px;
+		font-weight: bold;
+		color: #9676df;
+		text-decoration: none;
+		background: #ffffff;
+	}
+	.ab-btn:hover, .ab-btn.primary { background: #9676df; color: #ffffff; }
+	.ab-btn.primary:hover { background: #704CC2; border-color: #704CC2; }
+
+	/* Experience timeline */
+	.ab-timeline { display: grid; grid-template-columns: repeat(2, 1fr); gap: 30px; }
+	.ab-job {
+		background: #ffffff;
+		border: 1px solid #e0e0e0;
+		border-top: 5px solid #9676df;
+		border-radius: 8px;
+		padding: 30px;
+		box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+	}
+	.ab-job .when { font-size: 14px; font-weight: 600; color: #9676df; margin-bottom: 6px; }
+	.ab-job h3 { font-size: 22px; font-weight: 700; color: #333; margin-bottom: 4px; }
+	.ab-job .role { font-size: 16px; font-weight: 600; color: #565162; margin-bottom: 16px; }
+	.ab-list { list-style: none; padding: 0; margin: 0; }
+	.ab-list li {
+		position: relative;
+		padding-left: 20px;
+		margin-bottom: 10px;
+		font-size: 15px;
+		line-height: 1.6;
+	}
+	.ab-list li::before {
+		content: "•";
+		position: absolute;
+		left: 0;
+		color: #9676df;
+		font-weight: bold;
+		font-size: 18px;
+		line-height: 1.4;
+	}
+	.ab-promo {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: 8px;
+		margin-bottom: 16px;
+		font-size: 13px;
+		font-weight: 600;
+	}
+	.ab-promo span { background: #f5f1fd; color: #704CC2; border-radius: 20px; padding: 4px 12px; }
+	.ab-promo i { font-style: normal; color: #9676df; }
+
+	/* Strengths */
+	.ab-strengths { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+	.ab-strength {
+		background: #ffffff;
+		border-radius: 8px;
+		padding: 28px;
+		box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+	}
+	.ab-strength .num {
+		width: 40px;
+		height: 40px;
+		border-radius: 50%;
+		background: #9676df;
+		color: #ffffff;
+		font-weight: 700;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		margin-bottom: 16px;
+	}
+	.ab-strength h3 { font-size: 18px; font-weight: 700; color: #333; margin-bottom: 10px; }
+	.ab-strength p { font-size: 15px; margin: 0; }
+
+	/* Awards */
+	.ab-awards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 30px; }
+	.ab-award {
+		display: flex;
+		gap: 20px;
+		align-items: flex-start;
+		background: #ffffff;
+		border: 1px solid #e0e0e0;
+		border-radius: 8px;
+		padding: 28px;
+	}
+	.ab-award .icon {
+		flex: 0 0 56px;
+		height: 56px;
+		border-radius: 50%;
+		background: #f5f1fd;
+		color: #704CC2;
+		font-size: 26px;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+	}
+	.ab-award h3 { font-size: 19px; font-weight: 700; color: #333; margin-bottom: 4px; }
+	.ab-award .meta { font-size: 14px; color: #9676df; font-weight: 600; margin-bottom: 10px; }
+	.ab-award p { font-size: 15px; margin: 0; }
+	.ab-recognition { margin-top: 30px; font-size: 15px; }
+
+	/* Story */
+	.ab-story { max-width: 900px; }
+
+	/* Testimonials */
+	.ab-quotes { columns: 2; column-gap: 30px; }
+	.ab-quote {
+		break-inside: avoid;
+		background: #ffffff;
+		border-radius: 8px;
+		border-left: 4px solid #9676df;
+		padding: 28px 30px;
+		margin-bottom: 30px;
+		box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+	}
+	.ab-quote blockquote {
+		font-family: 'Cardo', serif;
+		font-size: 2rem;
+		font-style: italic;
+		line-height: 1.5;
+		color: #4a4458;
+		margin: 0 0 16px;
+	}
+	.ab-quote blockquote::before { content: "“"; color: #9676df; font-size: 4rem; line-height: 0; vertical-align: -0.4em; margin-right: 4px; }
+	.ab-quote cite { font-style: normal; font-size: 14px; font-weight: 600; color: #333; }
+	.ab-quote cite span { display: block; font-weight: 400; color: #8a8495; margin-top: 2px; }
+
+	@media (max-width: 900px) {
+		.ab-section { padding: 50px 6%; }
+		.ab-intro { flex-direction: column; text-align: center; gap: 30px; padding-top: 130px; }
+		.ab-intro .lead { margin-left: auto; margin-right: auto; }
+		.ab-buttons { justify-content: center; }
+		.ab-photo { flex-basis: auto; }
+		.ab-photo img { width: 170px; margin: 0 auto; }
+		.ab-intro h1 { font-size: 3.6rem; }
+		.ab-timeline, .ab-strengths, .ab-awards { grid-template-columns: 1fr; }
+		.ab-quotes { columns: 1; }
+	}
+	</style>
 </head>
 
 <body>
 	<div class="container">
 		<header class="header">
-     <div class="top-menu">
-       <a href="index.html">
-         <img src="images/logo.svg" alt="logo" class="logo">
-       </a>
-       <nav class="site-nav">
-         <ul>
-           <li><a href="index.html">Home</a>
-           </li>
-           <li><a href="about.html">About</a>
-           </li>
-           <li><a href="index.html#section-projects">Work</a>
-           </li>
-					 <li><a href="https://izabellatimmons.com/IzabellaTimmonsResume-port.pdf" target="_blank">Resume</a>
-           <li><a href="contact.html">Contact me</a>
-           </li>
-         </ul>
-       </nav>
-       <div class="menu-toggle">
-         <div class="hamburger"></div>
-       </div>
-     </div>
-     </header>
-		 <section class="aboutme-bckg">
-     <div class="about">
-			 <div class="about-img">
-            <img src="images/aboutme-mobile.png" alt="">
-			 </div>
-					<p>Oi! My name is Izabella Timmons.
-					<br>I’m a User Experience Designer, based in Columbus OH.</p>
-					<p>For the first seven years of my career, I worked as an electrician in a steel mill.
-             During this time, my primary responsibilities included maintenance and implementation of large overhead cranes used to move vats of molten steel. I enjoyed the challenge and new technologies and proving my value in a gritty masculine environment.</p>
-					<p>Next, I transitioned to a role in customer service where I was responsible for ensuring positive customer experiences with a globally recognized luxury brand assisting their clients to fully understand products - as well as responding to customers who had not had a great product experience.</p>
-					<p>Both experiences helped me to develop a set of techniques and tools
-             for process improvement and learn how to practice empathy simply by listening to the stories of the people. I have learned, that to solve a problem it is crucial to understand the problem statement and underlying consumer need.</p>
-					<p>My passion for design is why I have decided to make a career change to align my career by doing something I love.</p>
-					<p>My odd abilities to use right-brain vs. left-brain let creativity run unbridled as a designer, or focus my analytical nature into hard skills. From years of technical work, an innate need to explore and understand keeps me enthusiastic about chasing the best solution. As a designer, I bring a natural tendency for empathy, as well as a passionate need to create effortless experiences.
-          </p>
+			<div class="top-menu">
+				<a href="index.html">
+					<img src="images/logo.svg" alt="Izabella Timmons logo" class="logo">
+				</a>
+				<nav class="site-nav">
+					<ul>
+						<li><a href="index.html">Home</a></li>
+						<li><a href="about.html">About</a></li>
+						<li><a href="index.html#section-projects">Work</a></li>
+						<li><a href="https://izabellatimmons.com/IzabellaTimmonsResume-port.pdf" target="_blank">Resume</a></li>
+					</ul>
+				</nav>
+				<div class="menu-toggle">
+					<div class="hamburger"></div>
 				</div>
-    </section>
+			</div>
+		</header>
+
+		<main class="ab">
+			<!-- Intro -->
+			<section class="ab-section ab-intro">
+				<div class="ab-photo">
+					<img src="images/aboutme-mobile.png" alt="Portrait of Izabella Timmons">
+				</div>
+				<div>
+					<p class="ab-eyebrow">Senior UX Designer · Columbus, Ohio</p>
+					<h1>Oi! I'm Izabella Timmons.</h1>
+					<p class="lead">I design clear, trustworthy experiences for complex enterprise and AI-assisted products. Over six years at <strong>IBM</strong> and <strong>Cardinal Health</strong>, I've taken on the tangled problems: cloud onboarding, infrastructure deployment and oncology data. I turn them into products people can understand and use with confidence.</p>
+					<div class="ab-buttons">
+						<a class="ab-btn primary" href="index.html#section-projects">See my work</a>
+						<a class="ab-btn" href="https://izabellatimmons.com/IzabellaTimmonsResume-port.pdf" target="_blank">Resume</a>
+						<a class="ab-btn" href="https://www.linkedin.com/in/izabella-timmons-b2116453/" target="_blank">LinkedIn</a>
+					</div>
+				</div>
+			</section>
+
+			<!-- Experience -->
+			<section class="ab-section tint">
+				<h2>Where I've worked</h2>
+				<div class="ab-timeline">
+					<div class="ab-job">
+						<p class="when">May 2026 – December 2026</p>
+						<h3>Cardinal Health</h3>
+						<p class="role">Senior UX Designer · Navista platform</p>
+						<ul class="ab-list">
+							<li>UX lead for Biopharma Insights, an AI-assisted oncology cohort builder that moved a free internal tool toward a paid product</li>
+							<li>Made natural language the source of truth that drives editable filters, and organized 60K raw biomarker values into NCCN-guided concepts</li>
+							<li>Designed a trust and validation layer so biopharma teams can inspect a cohort before acting on it</li>
+						</ul>
+					</div>
+					<div class="ab-job">
+						<p class="when">January 2020 – April 2026</p>
+						<h3>IBM</h3>
+						<p class="role">UX Designer → Senior Lead UX Designer</p>
+						<div class="ab-promo"><span>Individual contributor</span><i>→</i><span>Promoted twice</span><i>→</i><span>Senior Lead UX Designer</span></div>
+						<ul class="ab-list">
+							<li>Led the Deployable Architecture experience as DA Design Advocate: <strong>63% deployment growth</strong>, 81.25/100 satisfaction</li>
+							<li>Led the onboarding migration to Partner Center: <strong>~80% faster onboarding</strong> and <strong>$540K</strong> in annual savings</li>
+							<li>Redesigned the IBM Cloud catalog and helped onboard new teammates to the catalog design team</li>
+						</ul>
+					</div>
+				</div>
+			</section>
+
+			<!-- Strengths -->
+			<section class="ab-section">
+				<h2>What I bring to the work</h2>
+				<div class="ab-strengths">
+					<div class="ab-strength">
+						<div class="num">1</div>
+						<h3>Making the complex simple</h3>
+						<p>I ramp up fast on deeply technical spaces, like cloud infrastructure, compliance workflows and oncology data, and make them understandable for the people who have to use them.</p>
+					</div>
+					<div class="ab-strength">
+						<div class="num">2</div>
+						<h3>Research-grounded decisions</h3>
+						<p>I partner closely with research and ground teams in real user needs, so design discussions stay focused on users and decisions hold up.</p>
+					</div>
+					<div class="ab-strength">
+						<div class="num">3</div>
+						<h3>Leading through ambiguity</h3>
+						<p>I move cross-functional teams from confusion to alignment, often on tight deadlines with ambiguous requirements and many stakeholders.</p>
+					</div>
+					<div class="ab-strength">
+						<div class="num">4</div>
+						<h3>Designing for trust</h3>
+						<p>In AI and data products, I design the layer that lets people see, control and trust what the system did, not just the feature itself.</p>
+					</div>
+					<div class="ab-strength">
+						<div class="num">5</div>
+						<h3>Connecting design to business</h3>
+						<p>I tie design work to outcomes leaders care about: adoption, time saved and cost reduced.</p>
+					</div>
+					<div class="ab-strength">
+						<div class="num">6</div>
+						<h3>Lifting the team</h3>
+						<p>I share ways of working, onboard new teammates and bring energy and curiosity that make hard work fun.</p>
+					</div>
+				</div>
+			</section>
+
+			<!-- Awards -->
+			<section class="ab-section tint">
+				<h2>Awards &amp; recognition</h2>
+				<div class="ab-awards">
+					<div class="ab-award">
+						<div class="icon">★</div>
+						<div>
+							<h3>IBM Trailblazer Design Award</h3>
+							<p class="meta">June 2021 · Arin Bhowmick, VP and Chief Design Officer</p>
+							<p>Recognizes designers who break down silos, innovate at scale and bring great energy to IBM's global design community. Awarded for my work on the IBM Cloud catalog.</p>
+						</div>
+					</div>
+					<div class="ab-award">
+						<div class="icon">★</div>
+						<div>
+							<h3>IBM Selectric Award</h3>
+							<p class="meta">IBM Cloud</p>
+							<p>Awarded for simplifying the IBM Cloud catalog and for taking a keystone role as Deployable Architecture Design Advocate across several of IBM's biggest initiatives.</p>
+						</div>
+					</div>
+				</div>
+				<p class="ab-recognition">Also recognized by peers with IBM BluePoints awards in 2023 and 2024, including for "making IBM a world-class product organization by engaging in courageous conversations."</p>
+			</section>
+
+			<!-- Story -->
+			<section class="ab-section">
+				<h2>How I became a designer</h2>
+				<div class="ab-story">
+					<p>My path to design didn't start in a studio. For the first seven years of my career, I was an <strong>electrician in a steel mill</strong>, maintaining and installing the large overhead cranes that move vats of molten steel. I loved the challenge and the technology, and I learned to prove my value in a tough, male-dominated environment.</p>
+					<p>Next, I moved into <strong>customer service for a globally recognized luxury brand</strong>, helping clients fully understand products and caring for customers who'd had a poor experience.</p>
+					<p>Both roles taught me the habits I still use every day: improving processes, listening closely to people's stories, and making sure I understand the real problem and the need behind it before solving anything. That curiosity, and my love of making things effortless, led me to UX design.</p>
+					<p>Today I bring both sides of that background to my work: the analytical mind of someone who troubleshoots complex systems, and the empathy of someone who has spent years listening to the people those systems are meant to serve.</p>
+				</div>
+			</section>
+
+			<!-- Testimonials -->
+			<section class="ab-section tint">
+				<h2>What people say about Izabella Timmons</h2>
+				<div class="ab-quotes">
+					<figure class="ab-quote">
+						<blockquote>Izabella is an irreplaceable addition to the IBM Cloud catalog design team. She's quickly understood and navigated complex areas. She consistently brings questions, flows, and prototypes — particularly earning the respect of our developers.</blockquote>
+						<cite>IBM Trailblazer Design Award citation<span>2021</span></cite>
+					</figure>
+					<figure class="ab-quote">
+						<blockquote>You never shy away from a tough problem; quite the opposite, you run toward them. You take action, moving teams from ambiguity and confusion toward alignment and clarity.</blockquote>
+						<cite>Brendan F.<span>IBM Cloud, peer recognition, 2023</span></cite>
+					</figure>
+					<figure class="ab-quote">
+						<blockquote>Izabella has ramped up on deployable architectures — a very challenging space — in record time, and has led the push for improvements to all aspects of the DA experience. She has designed a compelling vision in which users can easily customize architectures without ever touching code.</blockquote>
+						<cite>Virginia N.<span>IBM</span></cite>
+					</figure>
+					<figure class="ab-quote">
+						<blockquote>These are not easy things to understand, and they're even less easy to make simple for others to understand and use. Izabella has been AMAZING at ramping up on the problem and working with cross-disciplinary folks to get all the info she needs.</blockquote>
+						<cite>Brendan F.<span>IBM Cloud, design intent review</span></cite>
+					</figure>
+					<figure class="ab-quote">
+						<blockquote>Iz has worked in some of the most high-tension, high-complexity areas in core platform, and has always maintained a positive energy, curiosity and enthusiasm for the work that is infectious.</blockquote>
+						<cite>IBM Selectric Award citation</cite>
+					</figure>
+					<figure class="ab-quote">
+						<blockquote>Thank you for your impact, inspiration, and confidence to lead extremely smart teammates in very ambiguous circumstances.</blockquote>
+						<cite>Brendan F.<span>IBM Cloud, peer recognition, 2024</span></cite>
+					</figure>
+					<figure class="ab-quote">
+						<blockquote>The biggest shoutout for absolutely crushing the design review. The designs are making awesome progress, and it got the group excited about what we are delivering.</blockquote>
+						<cite>Madi S.<span>IBM, Partner Center design review</span></cite>
+					</figure>
+				</div>
+			</section>
+		</main>
+
 		<footer>
 			<h4>Get in touch</h4>
 			<div class="social">
 				<ul class="icons-social">
-					<li>	<a href="https://www.linkedin.com/in/izabella-timmons-b2116453/"><i class="flaticon-linkedin"></i>
-					</a>
-					</li>
-					<li>	<a href="https://www.behance.net/bellaiza63c4d4"><i class="flaticon-behance"></i>
-					</a>
-					</li>
-					<li>	<a href="https://github.com/Bellaiza631"><i class="flaticon-github"></i>
-					</a>
-					</li>
-					<li>	<a href="https://twitter.com/Izabell23351266"><i class="flaticon-twitter"></i>
-					</a>
-					</li>
-					<li>	<a href="contact.html"><i class="flaticon-mail"></i>
-					</a>
-					</li>
+					<li><a href="https://www.linkedin.com/in/izabella-timmons-b2116453/" aria-label="LinkedIn"><i class="flaticon-linkedin"></i></a></li>
+					<li><a href="https://www.behance.net/bellaiza63c4d4" aria-label="Behance"><i class="flaticon-behance"></i></a></li>
+					<li><a href="https://github.com/Bellaiza631" aria-label="GitHub"><i class="flaticon-github"></i></a></li>
+					<li><a href="https://twitter.com/Izabell23351266" aria-label="Twitter"><i class="flaticon-twitter"></i></a></li>
 				</ul>
 			</div>
-			<p>Designed and developed by Izabella Timmons | © Copyright 2019</p>
+			<p>Designed and developed by Izabella Timmons | © 2026</p>
 		</footer>
-
-	<!-- Global site tag (gtag.js) - Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=UA-128981519-1"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'UA-128981519-1');
-</script>
+	</div>
 
 	<script src="js/design.js"></script>
 </body>
