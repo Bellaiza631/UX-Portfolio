@@ -69,71 +69,6 @@
 	.ab-btn:hover, .ab-btn.primary { background: #9676df; color: #ffffff; }
 	.ab-btn.primary:hover { background: #704CC2; border-color: #704CC2; }
 
-	/* Experience timeline */
-	.ab-timeline { display: grid; grid-template-columns: repeat(2, 1fr); gap: 30px; }
-	.ab-job {
-		background: #ffffff;
-		border: 1px solid #e0e0e0;
-		border-top: 5px solid #9676df;
-		border-radius: 8px;
-		padding: 30px;
-		box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
-	}
-	.ab-job .when { font-size: 14px; font-weight: 600; color: #9676df; margin-bottom: 6px; }
-	.ab-job h3 { font-size: 22px; font-weight: 700; color: #333; margin-bottom: 4px; }
-	.ab-job .role { font-size: 16px; font-weight: 600; color: #565162; margin-bottom: 16px; }
-	.ab-list { list-style: none; padding: 0; margin: 0; }
-	.ab-list li {
-		position: relative;
-		padding-left: 20px;
-		margin-bottom: 10px;
-		font-size: 15px;
-		line-height: 1.6;
-	}
-	.ab-list li::before {
-		content: "•";
-		position: absolute;
-		left: 0;
-		color: #9676df;
-		font-weight: bold;
-		font-size: 18px;
-		line-height: 1.4;
-	}
-	.ab-promo {
-		display: flex;
-		flex-wrap: wrap;
-		align-items: center;
-		gap: 8px;
-		margin-bottom: 16px;
-		font-size: 13px;
-		font-weight: 600;
-	}
-	.ab-promo span { background: #f5f1fd; color: #704CC2; border-radius: 20px; padding: 4px 12px; }
-	.ab-promo i { font-style: normal; color: #9676df; }
-
-	/* Strengths */
-	.ab-strengths { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
-	.ab-strength {
-		background: #ffffff;
-		border-radius: 8px;
-		padding: 28px;
-		box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
-	}
-	.ab-strength .num {
-		width: 40px;
-		height: 40px;
-		border-radius: 50%;
-		background: #9676df;
-		color: #ffffff;
-		font-weight: 700;
-		display: flex;
-		align-items: center;
-		justify-content: center;
-		margin-bottom: 16px;
-	}
-	.ab-strength h3 { font-size: 18px; font-weight: 700; color: #333; margin-bottom: 10px; }
-	.ab-strength p { font-size: 15px; margin: 0; }
-
 	/* Awards */
 	.ab-awards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 30px; }
 	.ab-award {
@@ -159,7 +94,6 @@
 	.ab-award h3 { font-size: 19px; font-weight: 700; color: #333; margin-bottom: 4px; }
 	.ab-award .meta { font-size: 14px; color: #9676df; font-weight: 600; margin-bottom: 10px; }
 	.ab-award p { font-size: 15px; margin: 0; }
-	.ab-recognition { margin-top: 30px; font-size: 15px; }
 
 	/* Story */
 	.ab-story { max-width: 900px; }
@@ -195,7 +129,7 @@
 		.ab-photo { flex-basis: auto; }
 		.ab-photo img { width: 170px; margin: 0 auto; }
 		.ab-intro h1 { font-size: 3.6rem; }
-		.ab-timeline, .ab-strengths, .ab-awards { grid-template-columns: 1fr; }
+		.ab-awards { grid-template-columns: 1fr; }
 		.ab-quotes { columns: 1; }
 	}
 	</style>
@@ -230,77 +164,12 @@
 				</div>
 				<div>
 					<p class="ab-eyebrow">Senior UX Designer · Columbus, Ohio</p>
-					<h1>Oi! I'm Izabella Timmons.</h1>
-					<p class="lead">I design clear, trustworthy experiences for complex enterprise and AI-assisted products. Over six years at <strong>IBM</strong> and <strong>Cardinal Health</strong>, I've taken on the tangled problems: cloud onboarding, infrastructure deployment and oncology data. I turn them into products people can understand and use with confidence.</p>
+					<h1>I'm Izabella Timmons.</h1>
+					<p class="lead">I spent over six years at <strong>IBM</strong>, growing from individual contributor to Senior Lead UX Designer. Along the way, my work at IBM cut onboarding time by 80% and saved IBM $540K a year. In May 2026, I joined <strong>Cardinal Health</strong> to lead UX for an AI-assisted oncology product, where I helped turn a free internal tool into Biopharma Insights, a paid product for biopharma research teams, and shipped its MVP.</p>
 					<div class="ab-buttons">
 						<a class="ab-btn primary" href="index.html#section-projects">See my work</a>
 						<a class="ab-btn" href="https://izabellatimmons.com/IzabellaTimmonsResume-port.pdf" target="_blank">Resume</a>
 						<a class="ab-btn" href="https://www.linkedin.com/in/izabella-timmons-b2116453/" target="_blank">LinkedIn</a>
-					</div>
-				</div>
-			</section>
-
-			<!-- Experience -->
-			<section class="ab-section tint">
-				<h2>Where I've worked</h2>
-				<div class="ab-timeline">
-					<div class="ab-job">
-						<p class="when">May 2026 – December 2026</p>
-						<h3>Cardinal Health</h3>
-						<p class="role">Senior UX Designer · Navista platform</p>
-						<ul class="ab-list">
-							<li>UX lead for Biopharma Insights, an AI-assisted oncology cohort builder that moved a free internal tool toward a paid product</li>
-							<li>Made natural language the source of truth that drives editable filters, and organized 60K raw biomarker values into NCCN-guided concepts</li>
-							<li>Designed a trust and validation layer so biopharma teams can inspect a cohort before acting on it</li>
-						</ul>
-					</div>
-					<div class="ab-job">
-						<p class="when">January 2020 – April 2026</p>
-						<h3>IBM</h3>
-						<p class="role">UX Designer → Senior Lead UX Designer</p>
-						<div class="ab-promo"><span>Individual contributor</span><i>→</i><span>Promoted twice</span><i>→</i><span>Senior Lead UX Designer</span></div>
-						<ul class="ab-list">
-							<li>Led the Deployable Architecture experience as DA Design Advocate: <strong>63% deployment growth</strong>, 81.25/100 satisfaction</li>
-							<li>Led the onboarding migration to Partner Center: <strong>~80% faster onboarding</strong> and <strong>$540K</strong> in annual savings</li>
-							<li>Redesigned the IBM Cloud catalog and helped onboard new teammates to the catalog design team</li>
-						</ul>
-					</div>
-				</div>
-			</section>
-
-			<!-- Strengths -->
-			<section class="ab-section">
-				<h2>What I bring to the work</h2>
-				<div class="ab-strengths">
-					<div class="ab-strength">
-						<div class="num">1</div>
-						<h3>Making the complex simple</h3>
-						<p>I ramp up fast on deeply technical spaces, like cloud infrastructure, compliance workflows and oncology data, and make them understandable for the people who have to use them.</p>
-					</div>
-					<div class="ab-strength">
-						<div class="num">2</div>
-						<h3>Research-grounded decisions</h3>
-						<p>I partner closely with research and ground teams in real user needs, so design discussions stay focused on users and decisions hold up.</p>
-					</div>
-					<div class="ab-strength">
-						<div class="num">3</div>
-						<h3>Leading through ambiguity</h3>
-						<p>I move cross-functional teams from confusion to alignment, often on tight deadlines with ambiguous requirements and many stakeholders.</p>
-					</div>
-					<div class="ab-strength">
-						<div class="num">4</div>
-						<h3>Designing for trust</h3>
-						<p>In AI and data products, I design the layer that lets people see, control and trust what the system did, not just the feature itself.</p>
-					</div>
-					<div class="ab-strength">
-						<div class="num">5</div>
-						<h3>Connecting design to business</h3>
-						<p>I tie design work to outcomes leaders care about: adoption, time saved and cost reduced.</p>
-					</div>
-					<div class="ab-strength">
-						<div class="num">6</div>
-						<h3>Lifting the team</h3>
-						<p>I share ways of working, onboard new teammates and bring energy and curiosity that make hard work fun.</p>
 					</div>
 				</div>
 			</section>
@@ -326,17 +195,13 @@
 						</div>
 					</div>
 				</div>
-				<p class="ab-recognition">Also recognized by peers with IBM BluePoints awards in 2023 and 2024, including for "making IBM a world-class product organization by engaging in courageous conversations."</p>
 			</section>
 
 			<!-- Story -->
 			<section class="ab-section">
 				<h2>How I became a designer</h2>
 				<div class="ab-story">
-					<p>My path to design didn't start in a studio. For the first seven years of my career, I was an <strong>electrician in a steel mill</strong>, maintaining and installing the large overhead cranes that move vats of molten steel. I loved the challenge and the technology, and I learned to prove my value in a tough, male-dominated environment.</p>
-					<p>Next, I moved into <strong>customer service for a globally recognized luxury brand</strong>, helping clients fully understand products and caring for customers who'd had a poor experience.</p>
-					<p>Both roles taught me the habits I still use every day: improving processes, listening closely to people's stories, and making sure I understand the real problem and the need behind it before solving anything. That curiosity, and my love of making things effortless, led me to UX design.</p>
-					<p>Today I bring both sides of that background to my work: the analytical mind of someone who troubleshoots complex systems, and the empathy of someone who has spent years listening to the people those systems are meant to serve.</p>
+					<p>For the first seven years of my career, I worked as an electrician in a steel mill, maintaining the large overhead cranes used to move vats of molten steel. Next, I transitioned to customer service for a globally recognized luxury brand. Both experiences taught me to practice empathy simply by listening to the stories of the people, and that to solve a problem it is crucial to understand the underlying need. My passion for design is why I decided to make a career change to do something I love.</p>
 				</div>
 			</section>
 
