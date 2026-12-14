@@ -18,48 +18,6 @@
 	<link rel="stylesheet" type="text/css" href="icons/flaticon.css">
   <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
 	<style>
-/* Shared rounded panel behind project images, matching the Cardinal covers */
-.img-panel {
-	background: linear-gradient(135deg, #f7f7f7, #ececec);
-	border-radius: 18px;
-	aspect-ratio: 4 / 3;
-	display: flex;
-	align-items: center;
-	justify-content: center;
-}
-.image-uconnect .img-panel { margin: 60px 30px 0 0; }
-.image-oceanleaf .img-panel { margin: 60px 0; }
-/* IBM blue and gray bubbles, placed like the bubbles on the Cardinal covers */
-.img-panel { position: relative; overflow: hidden; }
-.img-panel img { position: relative; z-index: 1; }
-.img-panel::before, .img-panel::after {
-	content: "";
-	position: absolute;
-	border-radius: 50%;
-	aspect-ratio: 1;
-}
-.img-panel::before { background: rgba(15, 98, 254, 0.07); }
-.img-panel::after { background: rgba(29, 29, 29, 0.04); width: 27.5%; }
-/* Image on the right: blue top-left, gray bottom-right */
-.image-oceanleaf .img-panel::before { width: 25%; left: -5%; top: -5%; }
-.image-oceanleaf .img-panel::after { left: 80%; top: 75%; }
-/* Image on the left: blue top-right, gray bottom-left */
-.image-uconnect .img-panel::before { width: 22.5%; left: 80.6%; top: -3.3%; }
-.image-uconnect .img-panel::after { left: -6.25%; top: 75%; }
-.image-uconnect .img-panel img, .image-oceanleaf .img-panel img {
-	padding: 7%;
-	width: 100%;
-	height: 100%;
-	object-fit: contain;
-}
-@media screen and (max-width: 420px) {
-	.image-uconnect .img-panel, .image-oceanleaf .img-panel { margin: 25% 15% 0 15%; }
-	.image-uconnect .img-panel img, .image-oceanleaf .img-panel img { padding: 7%; }
-}
-@media screen and (min-width: 421px) and (max-width: 1024px) {
-	.image-uconnect .img-panel { margin: 60px 20px 0 20px; }
-	.image-uconnect .img-panel img, .image-oceanleaf .img-panel img { padding: 7%; }
-}
 	/* Placeholder for project cards whose image hasn't been added yet */
 	.card-ph {
 		display: flex;
@@ -183,12 +141,12 @@
 					<a href="DAProject.html">Learn more</a>
 				</div>
 				<div class="col-md-55  image-oceanleaf">
-					<div class="img-panel"><img src="images2/DeployableArch.png" alt="Deployable Architecture experience on IBM Cloud"></div>
+					<img src="images2/DeployableArch.png" alt="Deployable Architecture experience on IBM Cloud">
 				</div>
 			</section>
 			<section class="project row-index">
 				<div class="col-md-55  image-uconnect">
-					<div class="img-panel"><img src="images2/RMC.png" alt="Partner Center onboarding redesign"></div>
+					<img src="images2/RMC.png" alt="Partner Center onboarding redesign">
 				</div>
 				<div class="col-md-45  project-description">
 					<div class="logo-ucconect">
@@ -210,7 +168,7 @@
 					<a href="projectIBMCat.html">Learn more</a>
 				</div>
 				<div class="col-md-55  image-oceanleaf">
-					<div class="img-panel"><img src="images2/IBM_Catalog.png" alt="IBM Cloud catalog redesign"></div>
+					<img src="images2/IBM_Catalog.png" alt="IBM Cloud catalog redesign">
 				</div>
 			</section>
 		</main>

@@ -10,10 +10,6 @@
     </linearGradient>
   </defs>
 
-  <!-- Background -->
-  <rect width="800" height="600" rx="24" fill="url(#bg)"/>
-  <circle cx="60" cy="70" r="100" fill="#e41f35" opacity="0.05"/>
-  <circle cx="750" cy="560" r="110" fill="#1d1d1d" opacity="0.04"/>
 
   <!-- Browser window -->
   <g filter="url(#sh)">
