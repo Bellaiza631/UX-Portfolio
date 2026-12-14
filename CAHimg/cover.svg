@@ -2,70 +2,70 @@
   <title>Concept illustration: a plain-language request becomes editable filters</title>
   <defs>
     <filter id="sh" x="-10%" y="-10%" width="120%" height="130%">
-      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#565162" flood-opacity="0.14"/>
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000000" flood-opacity="0.14"/>
     </filter>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#f5f1fd"/>
-      <stop offset="1" stop-color="#e9e0fb"/>
+      <stop offset="0" stop-color="#f7f7f7"/>
+      <stop offset="1" stop-color="#ececec"/>
     </linearGradient>
   </defs>
 
   <!-- Background -->
   <rect width="800" height="600" rx="24" fill="url(#bg)"/>
-  <circle cx="735" cy="70" r="90" fill="#9676df" opacity="0.10"/>
-  <circle cx="60" cy="560" r="110" fill="#704CC2" opacity="0.07"/>
+  <circle cx="735" cy="70" r="90" fill="#e41f35" opacity="0.06"/>
+  <circle cx="60" cy="560" r="110" fill="#1d1d1d" opacity="0.04"/>
 
   <!-- Prompt card -->
   <g filter="url(#sh)">
     <rect x="80" y="60" width="640" height="130" rx="18" fill="#ffffff"/>
   </g>
-  <path d="M122 104 l5 13 13 5 -13 5 -5 13 -5 -13 -13 -5 13 -5 z" fill="#9676df"/>
-  <text x="155" y="112" font-size="13" font-weight="600" fill="#9676df" letter-spacing="1">DESCRIBE IN PLAIN LANGUAGE</text>
-  <text x="155" y="142" font-size="21" fill="#565162">Find adults with stage IV breast cancer</text>
-  <text x="155" y="170" font-size="21" fill="#565162">who started immunotherapy this year</text>
-  <circle cx="670" cy="140" r="24" fill="#704CC2"/>
+  <path d="M122 104 l5 13 13 5 -13 5 -5 13 -5 -13 -13 -5 13 -5 z" fill="#e41f35"/>
+  <text x="155" y="112" font-size="13" font-weight="600" fill="#e41f35" letter-spacing="1">DESCRIBE IN PLAIN LANGUAGE</text>
+  <text x="155" y="142" font-size="21" fill="#1d1d1d">Find adults with stage IV breast cancer</text>
+  <text x="155" y="170" font-size="21" fill="#1d1d1d">who started immunotherapy this year</text>
+  <circle cx="670" cy="140" r="24" fill="#1d1d1d"/>
   <path d="M659 140 h20 m-8 -8 l8 8 -8 8" stroke="#ffffff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 
   <!-- Connector -->
-  <line x1="400" y1="198" x2="400" y2="246" stroke="#9676df" stroke-width="3" stroke-dasharray="6 6" stroke-linecap="round"/>
-  <path d="M390 240 l10 12 10 -12" stroke="#9676df" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="400" y1="198" x2="400" y2="246" stroke="#9a9a9a" stroke-width="3" stroke-dasharray="6 6" stroke-linecap="round"/>
+  <path d="M390 240 l10 12 10 -12" stroke="#9a9a9a" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 
   <!-- Filters card -->
   <g filter="url(#sh)">
     <rect x="80" y="262" width="640" height="280" rx="18" fill="#ffffff"/>
   </g>
-  <text x="112" y="304" font-size="13" font-weight="600" fill="#9676df" letter-spacing="1">FILTERS YOU CAN SEE AND EDIT</text>
+  <text x="112" y="304" font-size="13" font-weight="600" fill="#e41f35" letter-spacing="1">FILTERS YOU CAN SEE AND EDIT</text>
 
   <!-- Row 1 -->
-  <g font-size="17" fill="#4a3f6b">
-    <rect x="112" y="326" width="250" height="46" rx="23" fill="#f5f1fd" stroke="#c9b8f0"/>
-    <circle cx="137" cy="349" r="10" fill="#9676df"/>
+  <g font-size="17" fill="#1d1d1d">
+    <rect x="112" y="326" width="250" height="46" rx="23" fill="#ffffff" stroke="#1d1d1d" stroke-width="1.3"/>
+    <circle cx="137" cy="349" r="10" fill="#1d1d1d"/>
     <path d="M132 349 l4 4 7 -8" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
     <text x="156" y="355"><tspan font-weight="600">Diagnosis</tspan> · Breast cancer</text>
 
-    <rect x="378" y="326" width="140" height="46" rx="23" fill="#f5f1fd" stroke="#c9b8f0"/>
-    <circle cx="403" cy="349" r="10" fill="#9676df"/>
+    <rect x="378" y="326" width="140" height="46" rx="23" fill="#ffffff" stroke="#1d1d1d" stroke-width="1.3"/>
+    <circle cx="403" cy="349" r="10" fill="#1d1d1d"/>
     <path d="M398 349 l4 4 7 -8" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
     <text x="422" y="355"><tspan font-weight="600">Stage</tspan> · IV</text>
 
     <!-- Row 2 -->
-    <rect x="112" y="388" width="280" height="46" rx="23" fill="#f5f1fd" stroke="#c9b8f0"/>
-    <circle cx="137" cy="411" r="10" fill="#9676df"/>
+    <rect x="112" y="388" width="280" height="46" rx="23" fill="#ffffff" stroke="#1d1d1d" stroke-width="1.3"/>
+    <circle cx="137" cy="411" r="10" fill="#1d1d1d"/>
     <path d="M132 411 l4 4 7 -8" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
     <text x="156" y="417"><tspan font-weight="600">Treatment</tspan> · Immunotherapy</text>
 
-    <rect x="408" y="388" width="200" height="46" rx="23" fill="#f5f1fd" stroke="#c9b8f0"/>
-    <circle cx="433" cy="411" r="10" fill="#9676df"/>
+    <rect x="408" y="388" width="200" height="46" rx="23" fill="#ffffff" stroke="#1d1d1d" stroke-width="1.3"/>
+    <circle cx="433" cy="411" r="10" fill="#1d1d1d"/>
     <path d="M428 411 l4 4 7 -8" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
     <text x="452" y="417"><tspan font-weight="600">Start</tspan> · This year</text>
   </g>
 
   <!-- Add filter -->
-  <rect x="112" y="450" width="140" height="42" rx="21" fill="none" stroke="#9676df" stroke-width="2" stroke-dasharray="5 5"/>
-  <text x="182" y="477" font-size="16" font-weight="600" fill="#704CC2" text-anchor="middle">+ Add filter</text>
+  <rect x="112" y="450" width="140" height="42" rx="21" fill="none" stroke="#9a9a9a" stroke-width="2" stroke-dasharray="5 5"/>
+  <text x="182" y="477" font-size="16" font-weight="600" fill="#e41f35" text-anchor="middle">+ Add filter</text>
 
   <!-- Matching patients bar -->
-  <text x="112" y="522" font-size="13" font-weight="600" fill="#8a8495" letter-spacing="1">MATCHING PATIENTS</text>
-  <rect x="290" y="512" width="398" height="12" rx="6" fill="#ede7fb"/>
-  <rect x="290" y="512" width="150" height="12" rx="6" fill="#704CC2"/>
+  <text x="112" y="522" font-size="13" font-weight="600" fill="#6b6b6b" letter-spacing="1">MATCHING PATIENTS</text>
+  <rect x="290" y="512" width="398" height="12" rx="6" fill="#e3e3e3"/>
+  <rect x="290" y="512" width="150" height="12" rx="6" fill="#e41f35"/>
 </svg>
