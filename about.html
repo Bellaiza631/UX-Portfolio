@@ -98,28 +98,67 @@
 	.ab-story { max-width: 900px; }
 
 	/* Testimonials */
-	.ab-quotes { columns: 2; column-gap: 30px; }
-	.ab-quote {
-		break-inside: avoid;
+	.tq-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 30px; align-items: stretch; }
+	.tq {
+		--c: #9676df;
+		display: flex;
+		flex-direction: column;
+		margin: 0;
 		background: #ffffff;
-		border-radius: 8px;
-		border-left: 4px solid #9676df;
-		padding: 28px 30px;
-		margin-bottom: 30px;
-		box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+		border-radius: 12px;
+		overflow: hidden;
+		box-shadow: 0 10px 30px rgba(86, 81, 98, 0.12);
 	}
-	.ab-quote blockquote {
-		font-family: 'Inter', sans-serif;
-		font-size: 2rem;
-		font-style: italic;
-		line-height: 1.5;
-		color: #4a4458;
-		margin: 0 0 16px;
+	.tq.c2 { --c: #704CC2; }
+	.tq.c3 { --c: #3638DE; }
+	.tq-mark {
+		display: block;
+		padding: 26px 30px 0;
+		font-family: Georgia, serif;
+		font-size: 64px;
+		font-weight: bold;
+		line-height: 0.9;
+		height: 44px;
+		color: var(--c);
 	}
-	.ab-quote blockquote::before { content: "“"; color: #9676df; font-size: 4rem; line-height: 0; vertical-align: -0.4em; margin-right: 4px; }
-	.ab-quote cite { font-style: normal; font-size: 14px; font-weight: 600; color: #333; }
-	.ab-quote cite span { display: block; font-weight: 400; color: #8a8495; margin-top: 2px; }
-
+	.tq blockquote {
+		flex: 1;
+		margin: 0;
+		padding: 10px 30px 40px;
+		font-size: 16px;
+		line-height: 1.7;
+		text-align: center;
+		color: #565162;
+	}
+	.tq-foot {
+		position: relative;
+		padding: 44px 20px 26px;
+		background: var(--c);
+		text-align: center;
+		color: #ffffff;
+	}
+	.tq-wave { position: absolute; left: 0; top: -39px; width: 100%; height: 40px; fill: var(--c); display: block; }
+	.tq-badge {
+		position: absolute;
+		left: 50%;
+		top: -46px;
+		transform: translateX(-50%);
+		width: 72px;
+		height: 72px;
+		border-radius: 50%;
+		background: #ffffff;
+		border: 4px solid #ffffff;
+		box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+		color: var(--c);
+		font-size: 22px;
+		font-weight: 700;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+	}
+	.tq-name { display: block; font-size: 18px; font-weight: 600; }
+	.tq-role { display: block; margin-top: 4px; font-size: 13px; opacity: 0.88; }
+	@media (max-width: 1100px) and (min-width: 901px) { .tq-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 	@media (max-width: 900px) {
 		.ab-section { padding: 50px 6%; }
 		.ab-intro { flex-direction: column; text-align: center; gap: 30px; padding-top: 130px; }
@@ -129,7 +168,7 @@
 		.ab-photo img { width: 170px; margin: 0 auto; }
 		.ab-intro h1 { font-size: 3.6rem; }
 		.ab-awards { grid-template-columns: 1fr; }
-		.ab-quotes { columns: 1; }
+		.tq-grid { grid-template-columns: 1fr; }
 	}
 	</style>
 </head>
@@ -211,34 +250,36 @@
 			<!-- Testimonials -->
 			<section class="ab-section tint">
 				<h2>What colleagues say</h2>
-				<div class="ab-quotes">
-					<figure class="ab-quote">
+				<div class="tq-grid">
+					<figure class="tq">
+						<span class="tq-mark" aria-hidden="true">“</span>
 						<blockquote>Izabella is an irreplaceable addition to the IBM Cloud catalog design team. She's quickly understood and navigated complex areas. She consistently brings questions, flows, and prototypes — particularly earning the respect of our developers.</blockquote>
-						<cite>IBM Trailblazer Design Award citation<span>2021</span></cite>
+						<figcaption class="tq-foot"><svg class="tq-wave" viewBox="0 0 400 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0,22 C70,2 140,0 200,16 C260,32 330,36 400,10 L400,40 L0,40 Z"/></svg><span class="tq-badge" aria-hidden="true">★</span><span class="tq-name">IBM Trailblazer Design Award</span><span class="tq-role">Award citation, 2021</span></figcaption>
 					</figure>
-					<figure class="ab-quote">
+					<figure class="tq c2">
+						<span class="tq-mark" aria-hidden="true">“</span>
 						<blockquote>You never shy away from a tough problem; quite the opposite, you run toward them. You take action, moving teams from ambiguity and confusion toward alignment and clarity.</blockquote>
-						<cite>Brendan F.<span>Principal Designer, IBM Cloud</span></cite>
+						<figcaption class="tq-foot"><svg class="tq-wave" viewBox="0 0 400 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0,22 C70,2 140,0 200,16 C260,32 330,36 400,10 L400,40 L0,40 Z"/></svg><span class="tq-badge" aria-hidden="true">BF</span><span class="tq-name">Brendan F.</span><span class="tq-role">Principal Designer, IBM Cloud</span></figcaption>
 					</figure>
-					<figure class="ab-quote">
+					<figure class="tq c3">
+						<span class="tq-mark" aria-hidden="true">“</span>
 						<blockquote>Izabella has ramped up on deployable architectures — a very challenging space — in record time, and has led the push for improvements to all aspects of the DA experience. She has designed a compelling vision in which users can easily customize architectures without ever touching code.</blockquote>
-						<cite>Virginia N.<span>Senior Lead Designer, IBM</span></cite>
+						<figcaption class="tq-foot"><svg class="tq-wave" viewBox="0 0 400 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0,22 C70,2 140,0 200,16 C260,32 330,36 400,10 L400,40 L0,40 Z"/></svg><span class="tq-badge" aria-hidden="true">VN</span><span class="tq-name">Virginia N.</span><span class="tq-role">Senior Lead Designer, IBM</span></figcaption>
 					</figure>
-					<figure class="ab-quote">
-						<blockquote>These are not easy things to understand, and they're even less easy to make simple for others to understand and use. Izabella has been AMAZING at ramping up on the problem and working with cross-disciplinary folks to get all the info she needs.</blockquote>
-						<cite>Brendan F.<span>Principal Designer, IBM Cloud</span></cite>
-					</figure>
-					<figure class="ab-quote">
+					<figure class="tq">
+						<span class="tq-mark" aria-hidden="true">“</span>
 						<blockquote>Iz has worked in some of the most high-tension, high-complexity areas in core platform, and has always maintained a positive energy, curiosity and enthusiasm for the work that is infectious.</blockquote>
-						<cite>JP P.<span>Manager, IBM · Selectric Award, 2025</span></cite>
+						<figcaption class="tq-foot"><svg class="tq-wave" viewBox="0 0 400 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0,22 C70,2 140,0 200,16 C260,32 330,36 400,10 L400,40 L0,40 Z"/></svg><span class="tq-badge" aria-hidden="true">JP</span><span class="tq-name">JP P.</span><span class="tq-role">Manager, IBM · Selectric Award, 2025</span></figcaption>
 					</figure>
-					<figure class="ab-quote">
+					<figure class="tq c2">
+						<span class="tq-mark" aria-hidden="true">“</span>
 						<blockquote>Thank you for your impact, inspiration, and confidence to lead extremely smart teammates in very ambiguous circumstances.</blockquote>
-						<cite>Brendan F.<span>Principal Designer, IBM Cloud</span></cite>
+						<figcaption class="tq-foot"><svg class="tq-wave" viewBox="0 0 400 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0,22 C70,2 140,0 200,16 C260,32 330,36 400,10 L400,40 L0,40 Z"/></svg><span class="tq-badge" aria-hidden="true">BF</span><span class="tq-name">Brendan F.</span><span class="tq-role">Principal Designer, IBM Cloud</span></figcaption>
 					</figure>
-					<figure class="ab-quote">
+					<figure class="tq c3">
+						<span class="tq-mark" aria-hidden="true">“</span>
 						<blockquote>The biggest shoutout for absolutely crushing the design review. The designs are making awesome progress, and it got the group excited about what we are delivering.</blockquote>
-						<cite>Madi S.<span>Product Manager, IBM</span></cite>
+						<figcaption class="tq-foot"><svg class="tq-wave" viewBox="0 0 400 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0,22 C70,2 140,0 200,16 C260,32 330,36 400,10 L400,40 L0,40 Z"/></svg><span class="tq-badge" aria-hidden="true">MS</span><span class="tq-name">Madi S.</span><span class="tq-role">Product Manager, IBM</span></figcaption>
 					</figure>
 				</div>
 			</section>
