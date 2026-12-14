@@ -166,7 +166,7 @@ body {
 	text-decoration: none;
 	font-size: 2rem;
 	/*font-size: 1.38vw;*/
-	font-family: 'Montserrat', sans-serif;
+	font-family: 'Inter', sans-serif;
 	font-weight: 400;
 	color: #ffffff;
 }
@@ -174,7 +174,7 @@ body {
 	text-decoration: none;
 	font-size: 2rem;
 	/*font-size: 1.38vw;*/
-	font-family: 'Montserrat', sans-serif;
+	font-family: 'Inter', sans-serif;
 	font-weight: 400;
 	color: #000000;
 }
@@ -182,7 +182,7 @@ body {
 	text-decoration: none;
 	font-size: 2rem;
 	/*font-size: 1.38vw;*/
-	font-family: 'Montserrat', sans-serif;
+	font-family: 'Inter', sans-serif;
 	font-weight: 400;
 	color: #4C367F;
 }
@@ -211,7 +211,7 @@ body {
 	position: relative;
 }
 .intro h1 {
-	font-family: 'Cardo', serif;
+	font-family: 'Inter', sans-serif;
 	font-size: 40px;
 	/*font-size: 5vw;*/
 	font-weight: bold;
@@ -221,7 +221,7 @@ body {
 	animation-name: gradient;
 }
 .intro p {
-	font-family: 'Montserrat', serif;
+	font-family: 'Inter', sans-serif;
 	font-size: 18px;
 	font-weight: 400;
 	line-height: 1.25;
@@ -302,7 +302,7 @@ body {
 	padding-bottom: 40px;
 }
 .intro-cs p {
-	font-family: 'Montserrat', serif;
+	font-family: 'Inter', sans-serif;
 	font-size: 18px;
 	/*font-size: 1.25vw;*/
 	font-weight: normal;
@@ -314,7 +314,7 @@ body {
 
 }
 .intro-cs a {
-	font-family: 'Montserrat', sans-serif;
+	font-family: 'Inter', sans-serif;
 	font-size: 18px;
 	font-weight: bold;
 	border: solid 3px #9676df;
@@ -350,13 +350,13 @@ body {
 	text-align: center;
 	font-size: 3.2rem;
 	/*font-size: 2.22vw;*/
-	font-family: 'Cardo', sans-serif;
+	font-family: 'Inter', sans-serif;
 	font-weight: bold;
 }
 .problem-solution p {
 	text-align: center;
 	font-size: 1.8rem;
-	font-family: 'Montserrat', sans-serif;
+	font-family: 'Inter', sans-serif;
 	font-weight: 400;
 	padding-top: 7%;
 	line-height: 150%;
@@ -386,7 +386,7 @@ body {
 .charts-results p {
 	font-size: 1.6rem;
 	/*font-size: 1.11vw;*/
-	font-family: 'Montserrat', sans-serif;
+	font-family: 'Inter', sans-serif;
 	text-align: center;
 	padding-top: 10%;
 }
@@ -429,7 +429,7 @@ body {
 }
 .percentage {
 	fill: #FF34D2;
-	font-family: 'Cardo', sans-serif;
+	font-family: 'Inter', sans-serif;
 	font-size: 0.4em;
 	font-weight: bolder;
 	text-anchor: middle;
@@ -511,23 +511,23 @@ body {
 
 }
 .project-description p {
-	font-family: 'Montserrat', sans-serif;
+	font-family: 'Inter', sans-serif;
 	font-size: 18px;;
 	/*font-size: 1.66vw;*/
-	font-weight: 300;
+	font-weight: 400;
 	line-height: 125%;
   padding: 20px 0 40px 0;
 }
 .project-description-oceanleaf p {
-	font-family: 'Montserrat', sans-serif;
+	font-family: 'Inter', sans-serif;
 	font-size: 18px;
 	/*font-size: 1.66vw;*/
-	font-weight: 300;
+	font-weight: 400;
 	line-height: 125%;
 	padding: 20px 20px 40px 0;
 }
 .project-description a {
-	font-family: 'Montserrat', sans-serif;
+	font-family: 'Inter', sans-serif;
 	font-size: 18px;
 	font-weight: bold;
 	border: solid 3px #9676df;
@@ -545,7 +545,7 @@ body {
 	color: #ffffff;
 }
 .project-description-oceanleaf a {
-    font-family: 'Montserrat', sans-serif;
+    font-family: 'Inter', sans-serif;
     font-size: 18px;
     font-weight: bold;
     border: solid 3px #9676df;
@@ -605,24 +605,24 @@ body {
 	display: flex;
 }
 .number {
-	font-family: 'cardo', sans-serif;
+	font-family: 'Inter', sans-serif;
 	font-size: 14rem;
 	color: #d5fbfaab;
 }
 .name {
-	font-family: 'cardo', sans-serif;
+	font-family: 'Inter', sans-serif;
 	font-size: 3.2rem;
 	margin: 5rem -15rem;
 	font-weight: bold;
 	color: #297170;
 }
 .number1 {
-	font-family: 'cardo', sans-serif;
+	font-family: 'Inter', sans-serif;
 	font-size: 14rem;
 	color: #d5e2fbab;
 }
 .name1 {
-	font-family: 'cardo', sans-serif;
+	font-family: 'Inter', sans-serif;
 	font-size: 3.2rem;
 	margin: 5rem -15rem;
 	font-weight: bold;
@@ -633,7 +633,7 @@ body {
 	height: auto;
 }
 .role-del-tools h2 {
-	font-family: 'cardo', sans-serif;
+	font-family: 'Inter', sans-serif;
 	font-size: 3.2rem;
 	/*font-size: 2.22vw;*/
 	font-weight: bold;
@@ -641,7 +641,7 @@ body {
 	padding-bottom: 8%;
 }
 .role-del-tools ul li {
-	font-family: 'Montserrat', sans-serif;
+	font-family: 'Inter', sans-serif;
 	font-size: 1.8rem;
 	/*font-size: 1.25vw;*/
 	font-weight: 400;
@@ -677,13 +677,13 @@ body {
 .tools {} .title {
 	font-size: 3.2rem;
 	/*font-size: 2.22vw;*/
-	font-family: 'Cardo', sans-serif;
+	font-family: 'Inter', sans-serif;
 	font-weight: bold;
 }
 .text-survey {
 	font-size: 2.4rem;
 	/*font-size: 1.66vw;*/
-	font-family: 'Montserrat', sans-serif;
+	font-family: 'Inter', sans-serif;
 	font-weight: 400;
 	padding-top: 70%;
 	width: 219px;
@@ -692,10 +692,10 @@ body {
 /*-----------------------------------------Competitive analysis---------------------------------------------------*/
 
 .analysis-description {
-	font-family: 'Montserrat', sans-serif;
+	font-family: 'Inter', sans-serif;
 	font-size: 1.8rem;
 	/*font-size: 1.25vw;*/
-	font-weight: 300;
+	font-weight: 400;
 	line-height: 125%;
 	padding: 5% 0 5% 0;
 }
@@ -732,10 +732,10 @@ body {
 	margin-right: auto;
 }
 .competitors p {
-	font-family: 'Montserrat', sans-serif;
+	font-family: 'Inter', sans-serif;
 	font-size: 1.8rem;
 	/*font-size: 1.25vw;*/
-	font-weight: 300;
+	font-weight: 400;
 	line-height: 125%;
 	padding-top: 15%;
   text-align: center;
@@ -785,24 +785,24 @@ body {
 	font-weight: 500;
 	padding-bottom: 3%;
 	padding-top: 5%;
-	font-family: 'Montserrat', sans-serif;
+	font-family: 'Inter', sans-serif;
 }
 .bold-persona {
 	font-weight: 500;
 	padding-top: 18px;
-	font-family: 'Montserrat', sans-serif;
+	font-family: 'Inter', sans-serif;
 }
 .bold-persona-ol {
 	font-weight: 500;
 	padding-top: 16px;
-	font-family: 'Montserrat', sans-serif;
+	font-family: 'Inter', sans-serif;
 }
 .data {
 	width: 50%;
-	font-family: 'Montserrat', sans-serif;
+	font-family: 'Inter', sans-serif;
 	font-size: 1.8rem;
 	/*font-size: 1.25vw;*/
-	font-weight: 300;
+	font-weight: 400;
 	line-height: 125%;
 }
 .data-oceanleaf {
@@ -810,15 +810,15 @@ body {
 	margin-right: auto;
   margin-left: auto;
   text-align: center;
-	font-family: 'Montserrat', sans-serif;
+	font-family: 'Inter', sans-serif;
 	font-size: 1.8rem;
 	/*font-size: 1.25vw;*/
-	font-weight: 300;
+	font-weight: 400;
 	line-height: 125%;
 }
 .persona-quote {
 	padding-top: 5%;
-	font-family: 'Montserrat', sans-serif;
+	font-family: 'Inter', sans-serif;
 	font-size: 1.8rem;
 	font-style: italic;
 	line-height: 125%;
@@ -826,10 +826,10 @@ body {
 	color: #5c70f7;
 }
 .persona-body {
-	font-family: 'Montserrat', sans-serif;
+	font-family: 'Inter', sans-serif;
 	font-size: 1.8rem;
 	/*font-size: 1.25vw;*/
-	font-weight: 300;
+	font-weight: 400;
 	line-height: 125%;
 }
 .persona-body ul {
@@ -852,7 +852,7 @@ body {
 	padding-left: 10%;
 }
 .persona-body li {
-	font-family: 'Montserrat', sans-serif;
+	font-family: 'Inter', sans-serif;
 	font-size: 1.8rem;
 	line-height: 125%;
 	padding-bottom: 12px;
@@ -874,9 +874,9 @@ body {
 	margin-right: auto;*/
 }
 .personas-description {
-	font-family: 'Montserrat', sans-serif;
+	font-family: 'Inter', sans-serif;
 	font-size: 1.8rem;
-	font-weight: 300;
+	font-weight: 400;
 	line-height: 125%;
 	padding-top: 4%;
 	padding-bottom: 4%;
@@ -916,7 +916,7 @@ body {
   height: 240px;
 }
 .avatar-quoteteste {
-	font-family: 'Montserrat', sans-serif;
+	font-family: 'Inter', sans-serif;
 	font-size: 1.8rem;
 	font-style: italic;
 	line-height: 125%;
@@ -935,10 +935,10 @@ body {
 /*-------------------------------------User stories and flows-------------------------------------------------*/
 
 .flows-description {
-	font-family: 'Montserrat', sans-serif;
+	font-family: 'Inter', sans-serif;
 	font-size: 1.8rem;
 	/*font-size: 1.25vw;*/
-	font-weight: 300;
+	font-weight: 400;
 	line-height: 125%;
 	padding-top: 5%;
 }
@@ -959,10 +959,10 @@ body {
 	box-shadow: 0px 1px 4px rgba(0, 0, 0, 0.25);*/
 }
 .lowfi-description {
-	font-family: 'Montserrat', sans-serif;
+	font-family: 'Inter', sans-serif;
 	font-size: 1.8rem;
 	/*font-size: 1.25vw;*/
-	font-weight: 300;
+	font-weight: 400;
 	line-height: 125%;
 	padding-top: 5%;
 }
@@ -986,7 +986,7 @@ body {
 	height: auto;
 }
 .lowfi-test-img p {
-	font-family: 'Montserrat', sans-serif;
+	font-family: 'Inter', sans-serif;
 	font-size: 1.8rem;
 	padding-bottom: 20px;
 	font-weight: bold;
@@ -1004,15 +1004,15 @@ body {
   font-weight: 500;
 }
 .list-ol {
-	font-family: 'Montserrat', sans-serif;
+	font-family: 'Inter', sans-serif;
 	font-size: 1.8rem;
 	/*font-size: 1.25vw;*/
-	font-weight: 300;
+	font-weight: 400;
 	line-height: 125%;
   padding-left: 40px;
 }
 .list-changes {
-	font-family: 'Montserrat', sans-serif;
+	font-family: 'Inter', sans-serif;
 	font-size: 1.8rem;
 	/*font-size: 1.25vw;*/
 	line-height: 125%;
@@ -1028,7 +1028,7 @@ body {
 	padding-top: 12px;
 }
 .list-ol li {
-	font-family: 'Montserrat', sans-serif;
+	font-family: 'Inter', sans-serif;
 	font-size: 1.8rem;
 	line-height: 125%;
 }
@@ -1060,10 +1060,10 @@ body {
 	height: auto;
 }
 .wire-description {
-	font-family: 'Montserrat', sans-serif;
+	font-family: 'Inter', sans-serif;
 	font-size: 1.8rem;
 	/*font-size: 1.25vw;*/
-	font-weight: 300;
+	font-weight: 400;
 	line-height: 125%;
 	padding-top: 5%;
 }
@@ -1079,17 +1079,17 @@ body {
 	box-shadow: 0px 1px 4px rgba(0, 0, 0, 0.25);*/
 }
 .branding h3 {
-	font-family: 'Montserrat', sans-serif;
+	font-family: 'Inter', sans-serif;
 	font-size: 2.2rem;
 	/*font-size: 1.52vw;*/
 	font-weight: 600;
 	padding-bottom: 5%;
 }
 .brand-description {
-	font-family: 'Montserrat', sans-serif;
+	font-family: 'Inter', sans-serif;
 	font-size: 1.8rem;
 	/*font-size: 1.25vw;*/
-	font-weight: 300;
+	font-weight: 400;
 	line-height: 125%;
 	padding-top: 5%;
 }
@@ -1116,10 +1116,10 @@ body {
 /*-------------------------------------Logo-------------------------------------------------*/
 
 .logo-description {
-	font-family: 'Montserrat', sans-serif;
+	font-family: 'Inter', sans-serif;
 	font-size: 18px;
 	/*font-size: 1.25vw;*/
-	font-weight: 300;
+	font-weight: 400;
 	line-height: 125%;
 }
 .logo-description p {
@@ -1154,10 +1154,10 @@ body {
 
 }
 .highfi-description {
-	font-family: 'Montserrat', sans-serif;
+	font-family: 'Inter', sans-serif;
 	font-size: 1.8rem;
 	/*font-size: 1.25vw;*/
-	font-weight: 300;
+	font-weight: 400;
 	line-height: 125%;
 	padding-top: 5%;
 }
@@ -1175,7 +1175,7 @@ body {
 .top {
 		font-size: 16px;
 		font-weight: 500;
-		font-family: 'Montserrat', sans-serif;
+		font-family: 'Inter', sans-serif;
 		margin-right: auto;
 		margin-left: auto;
 		text-align: center;
@@ -1186,7 +1186,7 @@ body {
 	font-weight: 500;
 	color: #000000;
 	/*font-size: 1.66vw;*/
-	font-family: 'Montserrat', sans-serif;
+	font-family: 'Inter', sans-serif;
 	text-decoration: none;
 }
 
@@ -1206,10 +1206,10 @@ body {
 /*-------------------------------------preference test-------------------------------------------------*/
 
 .preference-description {
-	font-family: 'Montserrat', sans-serif;
+	font-family: 'Inter', sans-serif;
 	font-size: 1.8rem;
 	/*font-size: 1.25vw;*/
-	font-weight: 300;
+	font-weight: 400;
 	line-height: 125%;
 	padding: 5% 0 3% 0;
 }
@@ -1240,10 +1240,10 @@ body {
 /*-------------------------------------Footer-------------------------------------------------*/
 
 .conclusion {
-	font-family: 'Montserrat', sans-serif;
+	font-family: 'Inter', sans-serif;
 	font-size: 1.8rem;
 	/*font-size: 1.25vw;*/
-	font-weight: 300;
+	font-weight: 400;
 	line-height: 125%;
 	padding: 8% 0 10% 0;
 }
@@ -1266,15 +1266,15 @@ footer {
 	color: #ffffff;
 }
 footer h4 {
-	font-family: 'Cardo', sans-serif;
+	font-family: 'Inter', sans-serif;
 	font-weight: bold;
 	font-size: 2.5rem;
 	/*font-size: 2.5vw;*/
 	padding-top: 4%;
 }
 footer p {
-	font-family: 'Montserrat', sans-serif;
-	font-weight: 300;
+	font-family: 'Inter', sans-serif;
+	font-weight: 400;
 	font-size: 1.2rem;
 	padding-bottom: 3%;
 }
@@ -1321,10 +1321,10 @@ footer p {
 	overflow: hidden;
 }
 .about p {
-	font-family: 'Montserrat', serif;
+	font-family: 'Inter', sans-serif;
 	font-size: 18px;
 	/*font-size: 2.08vw;*/
-	font-weight: 300;
+	font-weight: 400;
 	line-height: 125%;
 	color: #565162;
 	padding-bottom:30px;
@@ -2117,10 +2117,10 @@ footer p {
 		padding-top: 5%;
 	}
 	.wire-description {
-		font-family: 'Montserrat', sans-serif;
+		font-family: 'Inter', sans-serif;
 		font-size: 1.8rem;
 		/* font-size: 1.25vw; */
-		font-weight: 300;
+		font-weight: 400;
 		line-height: 125%;
 		padding-top: 5%;
 	}
@@ -2148,17 +2148,17 @@ footer p {
 	  padding-left: 0;
 	}
 	.list-ol {
-		font-family: 'Montserrat', sans-serif;
+		font-family: 'Inter', sans-serif;
 		font-size: 1.8rem;
 		/*font-size: 1.25vw;*/
-		font-weight: 300;
+		font-weight: 400;
 		line-height: 125%;
 	}
 	.list-ol ul {
 		list-style: none;
 	}
 	.list-ol li {
-		font-family: 'Montserrat', sans-serif;
+		font-family: 'Inter', sans-serif;
 		font-size: 1.8rem;
 		line-height: 125%;
 	}
@@ -2245,7 +2245,7 @@ footer p {
 }
 
 .avatar-quoteteste {
-	font-family: 'Montserrat', sans-serif;
+	font-family: 'Inter', sans-serif;
 	font-size: 1.8rem;
 	font-style: italic;
 	line-height: 125%;
@@ -2293,7 +2293,7 @@ header::after {
 	border-bottom: none;
 }
 .site-nav a {
-	font-family: 'Montserrat', sans-serif;
+	font-family: 'Inter', sans-serif;
 	font-weight: 400;
 	font-size: 18px;
 	color: #565162;
@@ -2455,7 +2455,7 @@ header::after {
 	width: 100%;
 	height: auto;
 	font-size: 18px;
-	font-family: 'Montserrat', sans-serif;
+	font-family: 'Inter', sans-serif;
 	line-height: 125%;
 	margin-right: auto;
   margin-left: auto;
@@ -2463,7 +2463,7 @@ header::after {
 	text-align: center;
 }
 .connect-message h3 {
-	font-family: 'Cardo', sans-serif;
+	font-family: 'Inter', sans-serif;
 	font-size: 40px;
 	font-weight: bold;
 	line-height: 125%;
@@ -2473,7 +2473,7 @@ header::after {
 .connect-message p {
 	width: 100%;
 	padding-bottom: 60px;
-	font-weight: 300;
+	font-weight: 400;
 }
 .connect {
 	width: 100%;
@@ -2506,7 +2506,7 @@ header::after {
 }
 input {
 	font-size: 16px;
-	font-family: 'Montserrat', sans-serif;
+	font-family: 'Inter', sans-serif;
 	width: 500px;
 	display: block;
 	padding: 15px;
@@ -2516,7 +2516,7 @@ input {
 }
 textarea {
 	font-size: 16px;
-	font-family: 'Montserrat', sans-serif;
+	font-family: 'Inter', sans-serif;
 	width: 500px;
 	display: block;
 	padding: 50px;
@@ -2529,7 +2529,7 @@ textarea {
 	border: 1px solid #d1cfd8;
 }
 #contact-submit {
-	font-family: 'Montserrat', sans-serif;
+	font-family: 'Inter', sans-serif;
 	font-size: 18px;
 	font-weight: bold;
 	border: solid 3px #9676df;
@@ -2629,10 +2629,10 @@ padding-top: 100px;
 overflow: hidden;
 }
 .coverletter p {
-font-family: 'Montserrat', serif;
+font-family: 'Inter', sans-serif;
 font-size: 18px;
 /*font-size: 2.08vw;*/
-font-weight: 300;
+font-weight: 400;
 line-height: 125%;
 color: #565162;
 padding-bottom:30px;
@@ -2643,13 +2643,13 @@ padding-bottom:30px;
 }
 .coverletterlink a{
 	text-align: center;
-	font-family: 'Montserrat', serif;
+	font-family: 'Inter', sans-serif;
 	font-size: 18px;
 	font-weight: bold;
 	color: #565162;
 }
 .image4 a {
-	font-family: 'Montserrat', serif;
+	font-family: 'Inter', sans-serif;
 	font-size: 18px;
 	font-weight: bold;
 	color: #565162;
@@ -2658,7 +2658,7 @@ padding-bottom:30px;
 	text-align: center;
 }
 .portfolio-link a {
-	font-family: 'Montserrat', serif;
+	font-family: 'Inter', sans-serif;
 	font-size: 18px;
 	font-weight: bold;
 	color: #565162;
