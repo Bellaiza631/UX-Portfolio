@@ -29,6 +29,23 @@
 }
 .image-uconnect .img-panel { margin: 60px 30px 0 0; }
 .image-oceanleaf .img-panel { margin: 60px 0; }
+/* IBM blue and gray bubbles, placed like the bubbles on the Cardinal covers */
+.img-panel { position: relative; overflow: hidden; }
+.img-panel img { position: relative; z-index: 1; }
+.img-panel::before, .img-panel::after {
+	content: "";
+	position: absolute;
+	border-radius: 50%;
+	aspect-ratio: 1;
+}
+.img-panel::before { background: rgba(15, 98, 254, 0.07); }
+.img-panel::after { background: rgba(29, 29, 29, 0.04); width: 27.5%; }
+/* Image on the right: blue top-left, gray bottom-right */
+.image-oceanleaf .img-panel::before { width: 25%; left: -5%; top: -5%; }
+.image-oceanleaf .img-panel::after { left: 80%; top: 75%; }
+/* Image on the left: blue top-right, gray bottom-left */
+.image-uconnect .img-panel::before { width: 22.5%; left: 80.6%; top: -3.3%; }
+.image-uconnect .img-panel::after { left: -6.25%; top: 75%; }
 .image-uconnect .img-panel img, .image-oceanleaf .img-panel img {
 	padding: 7%;
 	width: 100%;
